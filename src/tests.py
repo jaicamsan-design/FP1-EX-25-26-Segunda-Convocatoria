@@ -122,7 +122,7 @@ def test_ejercicio8():
 # Descomenta las pruebas que quieras ejecutar #
 ###############################################
 
-#test_ejercicio1()
+test_ejercicio1()
 #test_ejercicio2()
 #test_ejercicio3()
 #test_ejercicio4()

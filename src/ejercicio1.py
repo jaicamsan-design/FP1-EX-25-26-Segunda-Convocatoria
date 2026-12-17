@@ -10,5 +10,13 @@ def suma_factoriales_hasta(n: int) -> int | None:
     Devuelve:
     int | None: Suma 0! + 1! + ... + n!, o None si n < 0.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    if n < 0:
+        return None
+
+    resultado = 1
+    factorial = 1
+    for i in range(1, n+1):
+        factorial = factorial * i
+        resultado += factorial
+
+    return resultado

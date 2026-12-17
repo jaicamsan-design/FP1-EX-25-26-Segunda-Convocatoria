@@ -11,5 +11,18 @@ def codifica_rle(texto: str) -> str:
     Devuelve:
     str: Cadena codificada en formato RLE.
     """
-    # TODO: Borra este comentario y la instruccion pass, e implementa la funcion
-    pass
+    if len(texto) == 0:
+        return ""
+
+    resultado = ""
+    contador = 0
+    letra_anterior = None
+
+    for i in texto:
+        while letra_anterior == None or i == letra_anterior:
+            letra_anterior = i
+            contador += 1
+
+                resultado += i
+                resultado += contador                
+    return resultado
